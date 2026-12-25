@@ -1,0 +1,2 @@
+# Preserve exact bytes in the SHA-256 manifests, including CSV line endings.
+* -text

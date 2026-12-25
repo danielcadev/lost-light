@@ -1,0 +1,1554 @@
+<?xml version="1.0"?>
+<VOTABLE version="1.3"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+    xmlns:stc="http://www.ivoa.net/xml/STC/v1.30">
+    <RESOURCE type="results">
+        <LINK title="applause_dr4.plate" content-role="doc" href="https://doi.org/10.17876/plate/dr.4/6"/>
+        <LINK title="applause_dr4.exposure" content-role="doc" href="https://doi.org/10.17876/plate/dr.4/2"/>
+        <TABLE name="applause_user_anonymous.2026-12-02-09-37-54-194290">
+                <FIELD name="plate_id" ucd="meta.id;meta.main" datatype="int"> <DESCRIPTION>Plate identification number</DESCRIPTION> </FIELD>
+                
+                <FIELD name="archive_id" ucd="meta.id" datatype="int"> <DESCRIPTION>Archive identification number</DESCRIPTION> </FIELD>
+                
+                <FIELD name="telescope" ucd="meta.id;instr.tel" arraysize="80" datatype="char"> <DESCRIPTION>Telescope name</DESCRIPTION> </FIELD>
+                
+                <FIELD name="ota_aperture" unit="m" ucd="stat.value;instr.tel" datatype="float"> <DESCRIPTION>Clear aperture of the telescope optical tube assembly (OTA)</DESCRIPTION> </FIELD>
+                
+                <FIELD name="filter" ucd="instr.param;instr.filter" arraysize="80" datatype="char"> <DESCRIPTION>Filter type used during the observation</DESCRIPTION> </FIELD>
+                
+                <FIELD name="emulsion" ucd="instr.plate.emulsion" arraysize="80" datatype="char"> <DESCRIPTION>Name of the photographic emulsion</DESCRIPTION> </FIELD>
+                
+                <FIELD name="numexp" ucd="meta.number;obs.sequence" datatype="short"> <DESCRIPTION>Number of exposures</DESCRIPTION> </FIELD>
+                
+                <FIELD name="exposure_id" ucd="meta.id" datatype="int"> <DESCRIPTION>Exposure identification number</DESCRIPTION> </FIELD>
+                
+                <FIELD name="date_orig_start" ucd="time.start;obs.exposure" arraysize="80" datatype="char"> <DESCRIPTION>Original recorded date of the sub-exposure (evening date)</DESCRIPTION> </FIELD>
+                
+                <FIELD name="ut_start" unit="Time[yyyy-mm-dd hh:mm:ss]" ucd="time.start;obs.exposure" arraysize="32" datatype="char"> <DESCRIPTION>UT date and time of the start of exposure</DESCRIPTION> </FIELD>
+                
+                <FIELD name="jd_start" ucd="time.start;obs.exposure" datatype="double"> <DESCRIPTION>Julian date at the start of exposure</DESCRIPTION> </FIELD>
+                
+                <FIELD name="exptime" unit="s" ucd="time.interval;obs.exposure" datatype="float"> <DESCRIPTION>Exposure time</DESCRIPTION> </FIELD>
+                
+                <FIELD name="ra_icrs" unit="deg" ucd="pos.eq.ra" datatype="double"> <DESCRIPTION>Right ascension of the source (International Celestial Reference System)</DESCRIPTION> </FIELD>
+                
+                <FIELD name="dec_icrs" unit="deg" ucd="pos.eq.dec" datatype="double"> <DESCRIPTION>Declination of the source (International Celestial Reference System)</DESCRIPTION> </FIELD>
+                
+                <FIELD name="flag_time" ucd="meta.code.qual" arraysize="1" datatype="char"> <DESCRIPTION>Quality flag of the recorded observation time</DESCRIPTION> </FIELD>
+                
+                <FIELD name="flag_coord" ucd="meta.code.qual" arraysize="1" datatype="char"> <DESCRIPTION>Quality flag of the recorded coordinates (right ascension and declination)</DESCRIPTION> </FIELD>
+                
+            <DATA>
+                <TABLEDATA>
+                    <TR>
+                        <TD>8748</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD></TD>
+                        <TD>Perutz Rot 680</TD>
+                        <TD>1</TD>
+                        <TD>38414</TD>
+                        <TD>1954-12-01</TD>
+                        <TD>1954-12-02 01:15:39</TD>
+                        <TD>2435078.55253</TD>
+                        <TD>1800.0</TD>
+                        <TD>89.0648</TD>
+                        <TD>32.5376</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>8764</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD></TD>
+                        <TD>Agfa Astro Z</TD>
+                        <TD>1</TD>
+                        <TD>38521</TD>
+                        <TD>1954-12-30</TD>
+                        <TD>1954-12-30 23:51:32</TD>
+                        <TD>2435107.49412</TD>
+                        <TD>1800.0</TD>
+                        <TD>38.2358</TD>
+                        <TD>61.4833</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>8915</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD></TD>
+                        <TD>Agfa Astro V</TD>
+                        <TD>1</TD>
+                        <TD>39328</TD>
+                        <TD>1955-09-19</TD>
+                        <TD>1955-09-19 23:52:38</TD>
+                        <TD>2435370.49488</TD>
+                        <TD>1800.0</TD>
+                        <TD>302.6522</TD>
+                        <TD>41.1674</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>8917</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>RG2(=630)</TD>
+                        <TD>Agfa Astro V</TD>
+                        <TD>1</TD>
+                        <TD>39331</TD>
+                        <TD>1955-09-20</TD>
+                        <TD>1955-09-20 19:47:21</TD>
+                        <TD>2435371.32455</TD>
+                        <TD>8400.0</TD>
+                        <TD>302.6522</TD>
+                        <TD>41.1674</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>8932</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>RG1(=610)</TD>
+                        <TD>Perutz Rot 680</TD>
+                        <TD>1</TD>
+                        <TD>39403</TD>
+                        <TD>1955-11-11</TD>
+                        <TD>1955-11-11 23:17:46</TD>
+                        <TD>2435423.47067</TD>
+                        <TD>3600.0</TD>
+                        <TD>71.4723</TD>
+                        <TD>19.1112</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9012</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>GG5(=455)</TD>
+                        <TD>Perutz Astro</TD>
+                        <TD>1</TD>
+                        <TD>39571</TD>
+                        <TD>1956-02-01</TD>
+                        <TD>1956-02-01 17:37:09</TD>
+                        <TD>2435505.23413</TD>
+                        <TD>1800.0</TD>
+                        <TD>8.3763</TD>
+                        <TD>62.2785</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9013</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>UG2</TD>
+                        <TD>Perutz Astro</TD>
+                        <TD>1</TD>
+                        <TD>39572</TD>
+                        <TD>1956-02-01</TD>
+                        <TD>1956-02-01 18:20:17</TD>
+                        <TD>2435505.26409</TD>
+                        <TD>1800.0</TD>
+                        <TD>8.3763</TD>
+                        <TD>62.2785</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9014</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>RG1(=610)</TD>
+                        <TD>Perutz Rot 680</TD>
+                        <TD>1</TD>
+                        <TD>39573</TD>
+                        <TD>1956-02-11</TD>
+                        <TD>1956-02-11 18:06:34</TD>
+                        <TD>2435515.25456</TD>
+                        <TD>1800.0</TD>
+                        <TD>8.3759</TD>
+                        <TD>62.2784</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9039</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>GG5(=455)</TD>
+                        <TD>Perutz Astro</TD>
+                        <TD>1</TD>
+                        <TD>39566</TD>
+                        <TD>1956-01-31</TD>
+                        <TD>1956-01-31 17:32:21</TD>
+                        <TD>2435504.2308</TD>
+                        <TD>1800.0</TD>
+                        <TD>8.3763</TD>
+                        <TD>62.2785</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9040</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>UG2</TD>
+                        <TD>Perutz Astro</TD>
+                        <TD>1</TD>
+                        <TD>39567</TD>
+                        <TD>1956-01-31</TD>
+                        <TD>1956-01-31 18:15:44</TD>
+                        <TD>2435504.26093</TD>
+                        <TD>1800.0</TD>
+                        <TD>8.3763</TD>
+                        <TD>62.2785</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9226</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>RG1(=610)</TD>
+                        <TD>Kodak Oa-E</TD>
+                        <TD>1</TD>
+                        <TD>40049</TD>
+                        <TD>1956-08-21</TD>
+                        <TD>1956-08-22 02:05:37</TD>
+                        <TD>2435707.58723</TD>
+                        <TD>2700.0</TD>
+                        <TD>7.6628</TD>
+                        <TD>62.3092</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9243</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>UG1</TD>
+                        <TD>Perutz Astro</TD>
+                        <TD>1</TD>
+                        <TD>40090</TD>
+                        <TD>1956-09-24</TD>
+                        <TD>1956-09-24 18:38:47</TD>
+                        <TD>2435741.27693</TD>
+                        <TD>1800.0</TD>
+                        <TD>314.7843</TD>
+                        <TD>-12.6272</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9245</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD></TD>
+                        <TD>Perutz Astro</TD>
+                        <TD>1</TD>
+                        <TD>40092</TD>
+                        <TD>1956-09-25</TD>
+                        <TD>1956-09-25 18:45:49</TD>
+                        <TD>2435742.28182</TD>
+                        <TD>1800.0</TD>
+                        <TD>298.3932</TD>
+                        <TD>35.7319</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9246</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD></TD>
+                        <TD>Kodak Oa-O</TD>
+                        <TD>1</TD>
+                        <TD>40093</TD>
+                        <TD>1956-09-25</TD>
+                        <TD>1956-09-25 19:28:42</TD>
+                        <TD>2435742.3116</TD>
+                        <TD>1800.0</TD>
+                        <TD>298.3932</TD>
+                        <TD>35.7319</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9247</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD></TD>
+                        <TD>Perutz Astro</TD>
+                        <TD>1</TD>
+                        <TD>40094</TD>
+                        <TD>1956-09-25</TD>
+                        <TD>1956-09-25 20:14:35</TD>
+                        <TD>2435742.34346</TD>
+                        <TD>1800.0</TD>
+                        <TD>298.3932</TD>
+                        <TD>35.7319</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9248</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>UG1</TD>
+                        <TD>Kodak Oa-O</TD>
+                        <TD>1</TD>
+                        <TD>40095</TD>
+                        <TD>1956-10-03</TD>
+                        <TD>1956-10-03 22:51:37</TD>
+                        <TD>2435750.45251</TD>
+                        <TD>2400.0</TD>
+                        <TD>7.6611</TD>
+                        <TD>62.3086</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9249</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>UG1</TD>
+                        <TD>Kodak Oa-O</TD>
+                        <TD>1</TD>
+                        <TD>40096</TD>
+                        <TD>1956-10-06</TD>
+                        <TD>1956-10-06 20:58:06</TD>
+                        <TD>2435753.37368</TD>
+                        <TD>2400.0</TD>
+                        <TD>7.661</TD>
+                        <TD>62.3085</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9269</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>RG1(=610)</TD>
+                        <TD>Agfa H-Alpha</TD>
+                        <TD>1</TD>
+                        <TD>40144</TD>
+                        <TD>1956-10-14</TD>
+                        <TD>1956-10-15 00:52:40</TD>
+                        <TD>2435761.53657</TD>
+                        <TD>3600.0</TD>
+                        <TD>7.6607</TD>
+                        <TD>62.3084</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9282</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>RG1(=610)</TD>
+                        <TD>Kodak Oa-E</TD>
+                        <TD>1</TD>
+                        <TD>40201</TD>
+                        <TD>1956-11-05</TD>
+                        <TD>1956-11-05 19:05:57</TD>
+                        <TD>2435783.2958</TD>
+                        <TD>3600.0</TD>
+                        <TD>7.6598</TD>
+                        <TD>62.3081</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9285</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>RG1(=610)</TD>
+                        <TD>Agfa H-Alpha</TD>
+                        <TD>1</TD>
+                        <TD>40230</TD>
+                        <TD>1956-11-09</TD>
+                        <TD>1956-11-09 18:22:48</TD>
+                        <TD>2435787.26583</TD>
+                        <TD>1800.0</TD>
+                        <TD>7.6597</TD>
+                        <TD>62.308</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9286</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>RG1(=610)</TD>
+                        <TD>Agfa H-Alpha</TD>
+                        <TD>1</TD>
+                        <TD>40231</TD>
+                        <TD>1956-11-09</TD>
+                        <TD>1956-11-09 19:15:39</TD>
+                        <TD>2435787.30253</TD>
+                        <TD>1800.0</TD>
+                        <TD>7.6597</TD>
+                        <TD>62.308</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9307</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>RG1(=610)</TD>
+                        <TD>Agfa H-Alpha</TD>
+                        <TD>1</TD>
+                        <TD>40186</TD>
+                        <TD>1956-10-31</TD>
+                        <TD>1956-10-31 18:13:58</TD>
+                        <TD>2435778.2597</TD>
+                        <TD>3600.0</TD>
+                        <TD>7.66</TD>
+                        <TD>62.3082</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9311</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>RG1(=610)</TD>
+                        <TD>Agfa H-Alpha</TD>
+                        <TD>1</TD>
+                        <TD>40199</TD>
+                        <TD>1956-10-31</TD>
+                        <TD>1956-10-31 23:06:11</TD>
+                        <TD>2435778.46263</TD>
+                        <TD>3600.0</TD>
+                        <TD>7.66</TD>
+                        <TD>62.3082</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9312</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>RG1(=610)</TD>
+                        <TD>Agfa H-Alpha</TD>
+                        <TD>1</TD>
+                        <TD>40200</TD>
+                        <TD>1956-10-31</TD>
+                        <TD>1956-11-01 00:19:59</TD>
+                        <TD>2435778.51388</TD>
+                        <TD>1800.0</TD>
+                        <TD>7.66</TD>
+                        <TD>62.3082</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9590</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>RG1(=610)</TD>
+                        <TD>Agfa H-Alpha</TD>
+                        <TD>1</TD>
+                        <TD>40742</TD>
+                        <TD>1957-08-04</TD>
+                        <TD>1957-08-04 23:53:58</TD>
+                        <TD>2436055.49581</TD>
+                        <TD>3300.0</TD>
+                        <TD>7.6492</TD>
+                        <TD>62.304</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>9592</TD>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel</TD>
+                        <TD>0.8</TD>
+                        <TD>RG1(=610)</TD>
+                        <TD>Agfa H-Alpha</TD>
+                        <TD>1</TD>
+                        <TD>40762</TD>
+                        <TD>1957-08-05</TD>
+                        <TD>1957-08-06 00:02:00</TD>
+                        <TD>2436056.50139</TD>
+                        <TD>1800.0</TD>
+                        <TD>7.6492</TD>
+                        <TD>62.304</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>13947</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Lumiere</TD>
+                        <TD>1</TD>
+                        <TD>54772</TD>
+                        <TD>1913-09-30</TD>
+                        <TD>1913-09-30 20:38:07</TD>
+                        <TD>2420041.3598</TD>
+                        <TD>2400.0</TD>
+                        <TD>326.5939</TD>
+                        <TD>0.9477</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>13948</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Lumiere</TD>
+                        <TD>1</TD>
+                        <TD>54773</TD>
+                        <TD>1913-09-30</TD>
+                        <TD>1913-09-30 21:43:56</TD>
+                        <TD>2420041.40551</TD>
+                        <TD>2700.0</TD>
+                        <TD>174.0622</TD>
+                        <TD>75.1522</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>13949</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Lumiere</TD>
+                        <TD>1</TD>
+                        <TD>54774</TD>
+                        <TD>1913-09-30</TD>
+                        <TD>1913-09-30 22:52:45</TD>
+                        <TD>2420041.4533</TD>
+                        <TD>2700.0</TD>
+                        <TD>3.6013</TD>
+                        <TD>1.3944</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>13956</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Lumiere</TD>
+                        <TD>1</TD>
+                        <TD>54801</TD>
+                        <TD>1913-10-29</TD>
+                        <TD>1913-10-29 21:48:40</TD>
+                        <TD>2420070.4088</TD>
+                        <TD>1800.0</TD>
+                        <TD>310.7657</TD>
+                        <TD>23.1364</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>13957</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Lumiere</TD>
+                        <TD>1</TD>
+                        <TD>54802</TD>
+                        <TD>1913-10-29</TD>
+                        <TD>1913-10-29 22:51:40</TD>
+                        <TD>2420070.45255</TD>
+                        <TD>1800.0</TD>
+                        <TD>354.7614</TD>
+                        <TD>15.0621</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>13959</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Lumiere</TD>
+                        <TD>1</TD>
+                        <TD>54804</TD>
+                        <TD>1913-10-29</TD>
+                        <TD>1913-10-30 00:57:20</TD>
+                        <TD>2420070.53981</TD>
+                        <TD>2040.0</TD>
+                        <TD>102.881</TD>
+                        <TD>32.5687</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>13960</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa isorapid</TD>
+                        <TD>1</TD>
+                        <TD>54805</TD>
+                        <TD>1913-10-29</TD>
+                        <TD>1913-10-30 01:50:56</TD>
+                        <TD>2420070.57704</TD>
+                        <TD>1800.0</TD>
+                        <TD>15.5703</TD>
+                        <TD>9.0321</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>13965</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Lumiere</TD>
+                        <TD>1</TD>
+                        <TD>54824</TD>
+                        <TD>1913-11-04</TD>
+                        <TD>1913-11-04 22:36:48</TD>
+                        <TD>2420076.44222</TD>
+                        <TD>2820.0</TD>
+                        <TD>354.9358</TD>
+                        <TD>16.0172</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>13970</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Lumiere</TD>
+                        <TD>1</TD>
+                        <TD>54848</TD>
+                        <TD>1913-11-06</TD>
+                        <TD>1913-11-06 23:03:51</TD>
+                        <TD>2420078.46101</TD>
+                        <TD>2700.0</TD>
+                        <TD>308.999</TD>
+                        <TD>27.8002</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>13974</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Lumiere</TD>
+                        <TD>1</TD>
+                        <TD>54860</TD>
+                        <TD>1913-11-22</TD>
+                        <TD>1913-11-22 19:21:52</TD>
+                        <TD>2420094.30685</TD>
+                        <TD>1800.0</TD>
+                        <TD>308.3657</TD>
+                        <TD>36.5916</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>13975</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Lumiere</TD>
+                        <TD>1</TD>
+                        <TD>54861</TD>
+                        <TD>1913-11-22</TD>
+                        <TD>1913-11-22 21:48:38</TD>
+                        <TD>2420094.40877</TD>
+                        <TD>1920.0</TD>
+                        <TD>359.1702</TD>
+                        <TD>18.0042</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>13988</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Lumiere</TD>
+                        <TD>1</TD>
+                        <TD>54912</TD>
+                        <TD>1913-12-31</TD>
+                        <TD>1913-12-31 20:32:25</TD>
+                        <TD>2420133.35584</TD>
+                        <TD>3600.0</TD>
+                        <TD>322.0304</TD>
+                        <TD>57.5554</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14004</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD></TD>
+                        <TD>1</TD>
+                        <TD>54946</TD>
+                        <TD>1914-01-23</TD>
+                        <TD>1914-01-23 00:00:00</TD>
+                        <TD>2420156.0</TD>
+                        <TD>7200.0</TD>
+                        <TD>349.2546</TD>
+                        <TD>69.2764</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14013</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD></TD>
+                        <TD>1</TD>
+                        <TD>54955</TD>
+                        <TD>1914-02-22</TD>
+                        <TD>1914-02-23 02:29:29</TD>
+                        <TD>2420186.60381</TD>
+                        <TD>3600.0</TD>
+                        <TD>199.3392</TD>
+                        <TD>1.9988</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14125</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Grieshaber</TD>
+                        <TD>1</TD>
+                        <TD>55181</TD>
+                        <TD>1914-04-28</TD>
+                        <TD>1914-04-28 22:03:47</TD>
+                        <TD>2420251.41929</TD>
+                        <TD>7200.0</TD>
+                        <TD>210.2528</TD>
+                        <TD>54.5839</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14126</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD></TD>
+                        <TD>1</TD>
+                        <TD>55182</TD>
+                        <TD>1914-04-28</TD>
+                        <TD>1914-04-29 00:25:18</TD>
+                        <TD>2420251.51757</TD>
+                        <TD>1800.0</TD>
+                        <TD>243.2662</TD>
+                        <TD>-22.8329</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14171</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Leto</TD>
+                        <TD>1</TD>
+                        <TD>55227</TD>
+                        <TD>1914-05-16</TD>
+                        <TD>1914-05-16 22:14:57</TD>
+                        <TD>2420269.42705</TD>
+                        <TD>1800.0</TD>
+                        <TD>243.746</TD>
+                        <TD>-20.4626</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14207</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Leto</TD>
+                        <TD>1</TD>
+                        <TD>55263</TD>
+                        <TD>1914-09-01</TD>
+                        <TD>1914-09-02 01:45:04</TD>
+                        <TD>2420377.57296</TD>
+                        <TD>2460.0</TD>
+                        <TD>347.9554</TD>
+                        <TD>-22.7499</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14222</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Hauff ultra</TD>
+                        <TD>1</TD>
+                        <TD>55278</TD>
+                        <TD>1914-09-21</TD>
+                        <TD>1914-09-22 02:50:02</TD>
+                        <TD>2420397.61808</TD>
+                        <TD>1800.0</TD>
+                        <TD>22.6991</TD>
+                        <TD>31.4405</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14258</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa isorapid</TD>
+                        <TD>1</TD>
+                        <TD>55315</TD>
+                        <TD>1914-11-16</TD>
+                        <TD>1914-11-16 23:37:17</TD>
+                        <TD>2420453.48422</TD>
+                        <TD>1860.0</TD>
+                        <TD>40.8218</TD>
+                        <TD>-7.8118</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14263</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa isorapid</TD>
+                        <TD>1</TD>
+                        <TD>55320</TD>
+                        <TD>1914-11-17</TD>
+                        <TD>1914-11-17 20:30:51</TD>
+                        <TD>2420454.35476</TD>
+                        <TD>1800.0</TD>
+                        <TD>308.1331</TD>
+                        <TD>28.1244</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14265</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD></TD>
+                        <TD>1</TD>
+                        <TD>55322</TD>
+                        <TD>1914-11-17</TD>
+                        <TD>1914-11-18 18:36:57</TD>
+                        <TD>2420455.27566</TD>
+                        <TD>3600.0</TD>
+                        <TD>297.9402</TD>
+                        <TD>18.7196</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14523</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa isorapid</TD>
+                        <TD>1</TD>
+                        <TD>55580</TD>
+                        <TD>1915-05-04</TD>
+                        <TD>1915-05-05 00:05:54</TD>
+                        <TD>2420622.5041</TD>
+                        <TD>1800.0</TD>
+                        <TD>283.6805</TD>
+                        <TD>-12.9258</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14562</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa isorapid</TD>
+                        <TD>1</TD>
+                        <TD>55619</TD>
+                        <TD>1915-06-08</TD>
+                        <TD>1915-06-08 23:31:01</TD>
+                        <TD>2420657.47987</TD>
+                        <TD>1800.0</TD>
+                        <TD>259.6376</TD>
+                        <TD>43.2463</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14647</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Hauff ultra</TD>
+                        <TD>1</TD>
+                        <TD>55704</TD>
+                        <TD>1915-09-09</TD>
+                        <TD>1915-09-10 01:55:27</TD>
+                        <TD>2420750.58017</TD>
+                        <TD>2460.0</TD>
+                        <TD>307.9138</TD>
+                        <TD>60.6397</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14652</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Hauff ultra</TD>
+                        <TD>1</TD>
+                        <TD>55710</TD>
+                        <TD>1915-09-10</TD>
+                        <TD>1915-09-11 00:56:10</TD>
+                        <TD>2420751.539</TD>
+                        <TD>1800.0</TD>
+                        <TD>307.9138</TD>
+                        <TD>60.6396</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>14770</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa isorapid</TD>
+                        <TD>1</TD>
+                        <TD>55827</TD>
+                        <TD>1915-11-29</TD>
+                        <TD>1915-11-29 20:49:26</TD>
+                        <TD>2420831.36766</TD>
+                        <TD>1800.0</TD>
+                        <TD>64.3803</TD>
+                        <TD>0.3873</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>15049</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa isorapid</TD>
+                        <TD>1</TD>
+                        <TD>56106</TD>
+                        <TD>1916-05-04</TD>
+                        <TD>1916-05-05 00:33:51</TD>
+                        <TD>2420988.52351</TD>
+                        <TD>1800.0</TD>
+                        <TD>236.0587</TD>
+                        <TD>-24.0608</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>15100</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa isorapid</TD>
+                        <TD>1</TD>
+                        <TD>56157</TD>
+                        <TD>1916-07-30</TD>
+                        <TD>1916-07-31 00:31:21</TD>
+                        <TD>2421075.52177</TD>
+                        <TD>1800.0</TD>
+                        <TD>294.1697</TD>
+                        <TD>18.3377</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>15172</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa isorapid</TD>
+                        <TD>1</TD>
+                        <TD>56229</TD>
+                        <TD>1916-09-25</TD>
+                        <TD>1916-09-26 01:33:57</TD>
+                        <TD>2421132.56524</TD>
+                        <TD>3600.0</TD>
+                        <TD>87.8639</TD>
+                        <TD>32.5214</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>15254</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa isorapid</TD>
+                        <TD>1</TD>
+                        <TD>56311</TD>
+                        <TD>1916-10-22</TD>
+                        <TD>1916-10-23 01:23:31</TD>
+                        <TD>2421159.558</TD>
+                        <TD>3600.0</TD>
+                        <TD>88.1184</TD>
+                        <TD>33.0194</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>15686</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa isorapid</TD>
+                        <TD>1</TD>
+                        <TD>56899</TD>
+                        <TD>1920-02-19</TD>
+                        <TD>1920-02-19 21:24:56</TD>
+                        <TD>2422374.39231</TD>
+                        <TD>17400.0</TD>
+                        <TD>121.1109</TD>
+                        <TD>12.6058</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>16347</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa isorapid</TD>
+                        <TD>1</TD>
+                        <TD>57485</TD>
+                        <TD>1921-10-10</TD>
+                        <TD>1921-10-11 00:17:51</TD>
+                        <TD>2422973.5124</TD>
+                        <TD>3000.0</TD>
+                        <TD>39.5002</TD>
+                        <TD>42.3399</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>17091</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa Ultra Spezial 10961</TD>
+                        <TD>1</TD>
+                        <TD>58306</TD>
+                        <TD>1924-12-26</TD>
+                        <TD>1924-12-26 18:44:05</TD>
+                        <TD>2424146.28061</TD>
+                        <TD>1800.0</TD>
+                        <TD>61.7729</TD>
+                        <TD>23.8184</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>17250</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Eastman Speedway</TD>
+                        <TD>1</TD>
+                        <TD>58503</TD>
+                        <TD>1926-01-12</TD>
+                        <TD>1926-01-13 00:07:09</TD>
+                        <TD>2424528.50497</TD>
+                        <TD>3600.0</TD>
+                        <TD>131.3807</TD>
+                        <TD>18.879</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>17251</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Eastman Speedway</TD>
+                        <TD>1</TD>
+                        <TD>58504</TD>
+                        <TD>1926-01-12</TD>
+                        <TD>1926-01-13 01:11:58</TD>
+                        <TD>2424528.54998</TD>
+                        <TD>3600.0</TD>
+                        <TD>131.3807</TD>
+                        <TD>18.879</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>17821</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa Astro</TD>
+                        <TD>1</TD>
+                        <TD>59130</TD>
+                        <TD>1929-12-21</TD>
+                        <TD>1929-12-21 19:41:29</TD>
+                        <TD>2425967.32047</TD>
+                        <TD>1800.0</TD>
+                        <TD>77.6181</TD>
+                        <TD>32.758</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>17824</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Imperial Panchrom HD2000</TD>
+                        <TD>1</TD>
+                        <TD>59133</TD>
+                        <TD>1929-12-22</TD>
+                        <TD>1929-12-23 16:46:04</TD>
+                        <TD>2425969.19866</TD>
+                        <TD>1860.0</TD>
+                        <TD>278.4985</TD>
+                        <TD>34.4332</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>17867</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa Astro Inhalo</TD>
+                        <TD>1</TD>
+                        <TD>59186</TD>
+                        <TD>1930-04-22</TD>
+                        <TD>1930-04-22 20:55:17</TD>
+                        <TD>2426089.37172</TD>
+                        <TD>1800.0</TD>
+                        <TD>109.2388</TD>
+                        <TD>21.3737</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>18074</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa Astro</TD>
+                        <TD>1</TD>
+                        <TD>59673</TD>
+                        <TD>1931-02-17</TD>
+                        <TD>1931-02-17 20:30:38</TD>
+                        <TD>2426390.35461</TD>
+                        <TD>3120.0</TD>
+                        <TD>85.866</TD>
+                        <TD>31.2467</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>18075</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa Astro Spiegelglas</TD>
+                        <TD>1</TD>
+                        <TD>59674</TD>
+                        <TD>1931-02-22</TD>
+                        <TD>1931-02-22 18:37:14</TD>
+                        <TD>2426395.27586</TD>
+                        <TD>1800.0</TD>
+                        <TD>97.3284</TD>
+                        <TD>29.9198</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>18077</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa Astro Spiegelglas</TD>
+                        <TD>1</TD>
+                        <TD>59676</TD>
+                        <TD>1931-02-22</TD>
+                        <TD>1931-02-22 19:54:01</TD>
+                        <TD>2426395.32918</TD>
+                        <TD>1800.0</TD>
+                        <TD>97.3284</TD>
+                        <TD>29.9198</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>18114</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa Astro</TD>
+                        <TD>1</TD>
+                        <TD>59720</TD>
+                        <TD>1931-03-17</TD>
+                        <TD>1931-03-17 19:08:28</TD>
+                        <TD>2426418.29755</TD>
+                        <TD>1800.0</TD>
+                        <TD>111.3544</TD>
+                        <TD>22.1953</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>18133</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Agfa Astro Spiegelglas</TD>
+                        <TD>1</TD>
+                        <TD>59740</TD>
+                        <TD>1931-03-18</TD>
+                        <TD>1931-03-18 19:19:29</TD>
+                        <TD>2426419.3052</TD>
+                        <TD>1800.0</TD>
+                        <TD>111.3544</TD>
+                        <TD>22.1953</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>18334</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>118</TD>
+                        <TD>1</TD>
+                        <TD>59980</TD>
+                        <TD>1932-05-05</TD>
+                        <TD>1932-05-06 00:21:27</TD>
+                        <TD>2426833.5149</TD>
+                        <TD>3600.0</TD>
+                        <TD>202.5063</TD>
+                        <TD>47.1221</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>18427</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Imperial 8443</TD>
+                        <TD>1</TD>
+                        <TD>60073</TD>
+                        <TD>1933-01-20</TD>
+                        <TD>1933-01-21 02:14:03</TD>
+                        <TD>2427093.59309</TD>
+                        <TD>3600.0</TD>
+                        <TD>141.2783</TD>
+                        <TD>16.5115</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>18432</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Imperial 8443</TD>
+                        <TD>1</TD>
+                        <TD>60078</TD>
+                        <TD>1933-01-25</TD>
+                        <TD>1933-01-25 22:06:02</TD>
+                        <TD>2427098.42086</TD>
+                        <TD>3600.0</TD>
+                        <TD>140.8784</TD>
+                        <TD>16.4465</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>18437</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Imperial 8443</TD>
+                        <TD>1</TD>
+                        <TD>60083</TD>
+                        <TD>1933-01-25</TD>
+                        <TD>1933-01-26 02:13:21</TD>
+                        <TD>2427098.5926</TD>
+                        <TD>3600.0</TD>
+                        <TD>140.8285</TD>
+                        <TD>16.4567</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>18488</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>Imperial A 378 D</TD>
+                        <TD>1</TD>
+                        <TD>60134</TD>
+                        <TD>1933-03-22</TD>
+                        <TD>1933-03-22 19:29:40</TD>
+                        <TD>2427154.31227</TD>
+                        <TD>1800.0</TD>
+                        <TD>58.0922</TD>
+                        <TD>15.4126</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>18813</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>125</TD>
+                        <TD>1</TD>
+                        <TD>60465</TD>
+                        <TD>1937-03-08</TD>
+                        <TD>1937-03-08 23:32:05</TD>
+                        <TD>2428601.48061</TD>
+                        <TD>3600.0</TD>
+                        <TD>174.7416</TD>
+                        <TD>49.1489</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>18816</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD>125</TD>
+                        <TD>1</TD>
+                        <TD>60468</TD>
+                        <TD>1937-03-10</TD>
+                        <TD>1937-03-11 00:28:02</TD>
+                        <TD>2428603.51947</TD>
+                        <TD>3600.0</TD>
+                        <TD>173.6743</TD>
+                        <TD>49.1496</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>19496</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD></TD>
+                        <TD>1</TD>
+                        <TD>61296</TD>
+                        <TD>1948-02-27</TD>
+                        <TD>1948-02-27 20:18:42</TD>
+                        <TD>2432609.34632</TD>
+                        <TD>3600.0</TD>
+                        <TD>133.3555</TD>
+                        <TD>51.319</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>19497</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD></TD>
+                        <TD>1</TD>
+                        <TD>61297</TD>
+                        <TD>1948-02-28</TD>
+                        <TD>1948-02-28 19:12:56</TD>
+                        <TD>2432610.30065</TD>
+                        <TD>3600.0</TD>
+                        <TD>133.3555</TD>
+                        <TD>51.319</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>19498</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD></TD>
+                        <TD>1</TD>
+                        <TD>61298</TD>
+                        <TD>1948-03-02</TD>
+                        <TD>1948-03-02 19:04:08</TD>
+                        <TD>2432613.29454</TD>
+                        <TD>7200.0</TD>
+                        <TD>133.3553</TD>
+                        <TD>51.3191</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>19499</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD></TD>
+                        <TD>1</TD>
+                        <TD>61299</TD>
+                        <TD>1948-03-02</TD>
+                        <TD>1948-03-02 22:29:35</TD>
+                        <TD>2432613.43721</TD>
+                        <TD>7200.0</TD>
+                        <TD>133.3553</TD>
+                        <TD>51.3191</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>19500</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD></TD>
+                        <TD>1</TD>
+                        <TD>61300</TD>
+                        <TD>1948-03-03</TD>
+                        <TD>1948-03-03 23:02:33</TD>
+                        <TD>2432614.4601</TD>
+                        <TD>2400.0</TD>
+                        <TD>170.0495</TD>
+                        <TD>13.5906</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                    <TR>
+                        <TD>19502</TD>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop</TD>
+                        <TD>1.0</TD>
+                        <TD></TD>
+                        <TD></TD>
+                        <TD>1</TD>
+                        <TD>61302</TD>
+                        <TD>1948-03-10</TD>
+                        <TD>1948-03-10 19:02:36</TD>
+                        <TD>2432621.29347</TD>
+                        <TD>4800.0</TD>
+                        <TD>133.3549</TD>
+                        <TD>51.3192</TD>
+                        <TD></TD>
+                        <TD></TD>
+                    </TR>
+                </TABLEDATA>
+            </DATA>
+        </TABLE>
+            <INFO name="QUERY_STATUS" value="OK" />
+            <INFO name="QUERY" value="SELECT TOP 15000 p.plate_id,p.archive_id,p.telescope,p.ota_aperture,p.filter,p.emulsion,p.numexp,x.exposure_id,x.date_orig_start,x.ut_start,x.jd_start,x.exptime,x.ra_icrs,x.dec_icrs,x.flag_time,x.flag_coord&#10;FROM applause_dr4.plate p JOIN applause_dr4.exposure x ON p.plate_id=x.plate_id&#10;WHERE x.jd_start&lt;2436115.5 AND x.exptime&gt;=1800 AND p.ota_aperture&gt;=0.8 AND p.method_code=1 AND p.numexp=1 AND x.ra_icrs IS NOT NULL AND x.dec_icrs IS NOT NULL&#10;ORDER BY p.plate_id" />
+            <INFO name="QUERY_LANGUAGE" value="adql-2.0" />
+            <INFO name="SOURCE" value="applause_dr4.plate" />
+            <INFO name="SOURCE" value="applause_dr4.exposure" />
+    </RESOURCE>
+    <RESOURCE type="meta" utype="adhoc:service">
+        <PARAM name="standardID" datatype="char" arraysize="*" value="ivo://ivoa.net/std/DataLink#links-1.0" />
+        <PARAM name="accessURL" datatype="char" arraysize="*" value="https://www.plate-archive.org/datalink/links" />
+        <GROUP name="inputParams">
+            <PARAM name="ID" datatype="char" arraysize="*" value="" ref="datalinkID"/>
+        </GROUP>
+    </RESOURCE>
+</VOTABLE>

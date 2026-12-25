@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<VOTABLE version="1.3"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+    xmlns:stc="http://www.ivoa.net/xml/STC/v1.30">
+    <RESOURCE type="results">
+        <LINK title="applause_dr4.archive" content-role="doc" href="https://doi.org/10.17876/plate/dr.4/1"/>
+        <TABLE name="applause_user_anonymous.2026-12-02-09-39-09-891628">
+                <FIELD name="archive_id" ucd="meta.id" datatype="int"> <DESCRIPTION>Archive identification number</DESCRIPTION> </FIELD>
+                
+                <FIELD name="archive_name" ucd="meta.id;meta.dataset" arraysize="80" datatype="char"> <DESCRIPTION>Archive name</DESCRIPTION> </FIELD>
+                
+                <FIELD name="institute" ucd="meta.id;instr.obsty" arraysize="80" datatype="char"> <DESCRIPTION>Institute responsible for the archive</DESCRIPTION> </FIELD>
+                
+            <DATA>
+                <TABLEDATA>
+                    <TR>
+                        <TD>102</TD>
+                        <TD>Grosser Schmidt-Spiegel (Hamburg)</TD>
+                        <TD>Hamburger Sternwarte</TD>
+                    </TR>
+                    <TR>
+                        <TD>103</TD>
+                        <TD>1m-Spiegelteleskop (Hamburg)</TD>
+                        <TD>Hamburger Sternwarte</TD>
+                    </TR>
+                </TABLEDATA>
+            </DATA>
+        </TABLE>
+            <INFO name="QUERY_STATUS" value="OK" />
+            <INFO name="QUERY" value="SELECT TOP 2 archive_id,archive_name,institute FROM applause_dr4.archive WHERE archive_id IN (102,103) ORDER BY archive_id" />
+            <INFO name="QUERY_LANGUAGE" value="adql-2.0" />
+            <INFO name="SOURCE" value="applause_dr4.archive" />
+    </RESOURCE>
+    <RESOURCE type="meta" utype="adhoc:service">
+        <PARAM name="standardID" datatype="char" arraysize="*" value="ivo://ivoa.net/std/DataLink#links-1.0" />
+        <PARAM name="accessURL" datatype="char" arraysize="*" value="https://www.plate-archive.org/datalink/links" />
+        <GROUP name="inputParams">
+            <PARAM name="ID" datatype="char" arraysize="*" value="" ref="datalinkID"/>
+        </GROUP>
+    </RESOURCE>
+</VOTABLE>
