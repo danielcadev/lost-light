@@ -1,0 +1,12 @@
+{
+  "plate": 9286,
+  "test": 8364,
+  "false_veto": 69,
+  "trace_cut": 1.3598037290573097,
+  "count_cut": 15.0,
+  "lines": 1,
+  "clusters": 1,
+  "either": 2,
+  "psf95_lost": 2,
+  "typical_lost": 0
+}

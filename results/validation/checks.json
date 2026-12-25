@@ -1,0 +1,153 @@
+{
+  "snapshot_members": 8,
+  "snapshot_sha256": "3f23e69c430d563bc219e1ddf0ddff6282b1ada79bbdd6b764d275aab8ed966c",
+  "original_inputs": 31,
+  "references": {
+    "gaia": {
+      "cones": 64,
+      "unique": 2385901,
+      "pilot": 120163
+    },
+    "ps1": {
+      "cones": 64,
+      "unique": 2136781,
+      "pilot": 102861
+    }
+  },
+  "secondary_metadata": {
+    "orthogonal-pattern.xml": "ea2a56092de3a5316dd0be48e3de8d000864a72863caef0ae022aedc2206b7c5",
+    "orthogonal-pattern.xml.request.json": "6ab9a62515c0ab45de52c1464694c31706f5b39347c854253d62897c44b8abc8",
+    "orthogonal-processes.xml": "d8d7731e50e369f8febbf835f7a094284adcc8e2ca2def0bb69c89eb57b71b99",
+    "orthogonal-processes.xml.request.json": "485c5b1d31c8cf1e970bd09c83d23e6b3cfd9687790b12dd5287c71659e25576",
+    "orthogonal-scans.xml": "cd54271fd0ac5c70bd53a27d7f99f5bcba952b0f839cae6468072f9e33e4a3f9",
+    "orthogonal-scans.xml.request.json": "220e0ca859257fcf2adedff5de6bcfd44030e7254e5957e920d137f10e791d81",
+    "orthogonal-solutions.xml": "22d8b4e151fa092eb8754f460d73ac941c779e28b903ed0dad043744d6ef7e27",
+    "orthogonal-solutions.xml.request.json": "2ec7543dd03ed82b5470ee0452fa7121abf24a719c54208628ad7b9ddbb75747"
+  },
+  "scans": {
+    "12163": {
+      "plate": 9307,
+      "primary": true,
+      "filename": "GS00725_x.fits",
+      "sha256": "06a9a68c27fd069168520bf8b1ab26927a9a58e32cc877493fcab67edf927556",
+      "tiles": 225,
+      "sources": 212186,
+      "invalid": 80,
+      "catalog_sha256": "34bb24d87dd477c077e38a9c052dc92d06c901d7f704388e754ce9f9a5952486"
+    },
+    "12169": {
+      "plate": 9311,
+      "primary": true,
+      "filename": "GS00730_x.fits",
+      "sha256": "12b21c0e0b67fc05f9d35305c9511f59e13950b72ee325d612a6e076082f6e94",
+      "tiles": 225,
+      "sources": 225711,
+      "invalid": 47,
+      "catalog_sha256": "9ccda3126e8c0e11c78bda3a4b10b465f1cebcfa958edb3810610e0070de8cb9"
+    },
+    "12176": {
+      "plate": 9285,
+      "primary": true,
+      "filename": "GS00739_y.fits",
+      "sha256": "d729907b5be75d6caedfe809c062e911bbc5c77bfe5b419c1190eb0e52a558d9",
+      "tiles": 225,
+      "sources": 209515,
+      "invalid": 54,
+      "catalog_sha256": "942876060b8c60403ea958fac707bfc8cd0515bc89f767c17c4622aaa90626d5"
+    },
+    "12178": {
+      "plate": 9286,
+      "primary": true,
+      "filename": "GS00740_y.fits",
+      "sha256": "7cc8c9618e1420fc66360ebfc23561f5c0c2485517024312318a01c0bfe98b5f",
+      "tiles": 225,
+      "sources": 232160,
+      "invalid": 73,
+      "catalog_sha256": "a2e64801f8d15637888d84debb49854ccd3276e41d2abdc5e66c880b6ee89f00"
+    },
+    "12164": {
+      "plate": 9307,
+      "primary": false,
+      "filename": "GS00725_y.fits",
+      "sha256": "3251d416009b2c320e281a84a3f524f25287c9c0712827158e0945b985adf3c8",
+      "tiles": 225,
+      "sources": 210997,
+      "invalid": 72,
+      "catalog_sha256": "00378ae4fbc59cd28f5511bc7e9f77ce131f81ff6a1bc8101fb66781d46a614c"
+    },
+    "12170": {
+      "plate": 9311,
+      "primary": false,
+      "filename": "GS00730_y.fits",
+      "sha256": "2803584c9ae9281217472b2f50e1b13d63797b9586cc86daf786f7859d2ec78b",
+      "tiles": 225,
+      "sources": 227106,
+      "invalid": 18,
+      "catalog_sha256": "646000dce283cff2c887cf4fdfad3eecebeef97ac59c431417495a1d6d3ed33c"
+    },
+    "12175": {
+      "plate": 9285,
+      "primary": false,
+      "filename": "GS00739_x.fits",
+      "sha256": "c44d22def8dd1e59ec609a3c765a9f7a6696d07cd1d65bce7a23e2377cdf99f9",
+      "tiles": 225,
+      "sources": 212550,
+      "invalid": 47,
+      "catalog_sha256": "cf5a70d8cb504b94750c15a94437591ab717775dd9feb68f9fc5da2471a67b7a"
+    },
+    "12177": {
+      "plate": 9286,
+      "primary": false,
+      "filename": "GS00740_x.fits",
+      "sha256": "5a645e24929aad334474611708fa61b22f4ff9c8053aa2cba9014286b6fa50f5",
+      "tiles": 225,
+      "sources": 232868,
+      "invalid": 50,
+      "catalog_sha256": "1148c963ec6d415d3b79ab7d047b4c0a33635c0d2d9b7f3bdac068d8bffa908b"
+    }
+  },
+  "numerical": {
+    "9307-9311": {
+      "unmatched": 29496,
+      "recomputed": 287,
+      "injections": 10209,
+      "counter_tests": 3444,
+      "counter_detected": 3444
+    },
+    "9311-9307": {
+      "unmatched": 43371,
+      "recomputed": 133,
+      "injections": 10269,
+      "counter_tests": 1596,
+      "counter_detected": 1596
+    },
+    "9285-9286": {
+      "unmatched": 60932,
+      "recomputed": 237,
+      "injections": 10164,
+      "counter_tests": 2844,
+      "counter_detected": 2844
+    },
+    "9286-9285": {
+      "unmatched": 83267,
+      "recomputed": 278,
+      "injections": 10278,
+      "counter_tests": 3336,
+      "counter_detected": 3336
+    }
+  },
+  "products": {
+    "survivors": 319,
+    "decisions": 319,
+    "review": 9,
+    "repeat-isolated": 140,
+    "focus": 4
+  },
+  "counts": {
+    "preliminary": 935,
+    "broad": 418,
+    "atypical": 76,
+    "coma_inconclusive": 319
+  },
+  "status": "passed"
+}

@@ -1,0 +1,104 @@
+{
+  "plate": 9311,
+  "source_profile_count": 32090,
+  "trials": [
+    {
+      "level": 0,
+      "n": 1141,
+      "input_flux": 0.0,
+      "sep": 17,
+      "initial": 0,
+      "profile95": 0,
+      "profile50": 0,
+      "new": 1
+    },
+    {
+      "level": 5,
+      "n": 1143,
+      "input_flux": 164254.60356233676,
+      "sep": 126,
+      "initial": 0,
+      "profile95": 0,
+      "profile50": 0,
+      "new": 108
+    },
+    {
+      "level": 8,
+      "n": 1141,
+      "input_flux": 262807.36569973885,
+      "sep": 740,
+      "initial": 1,
+      "profile95": 1,
+      "profile50": 1,
+      "new": 714
+    },
+    {
+      "level": 10,
+      "n": 1141,
+      "input_flux": 328509.2071246735,
+      "sep": 914,
+      "initial": 33,
+      "profile95": 33,
+      "profile50": 22,
+      "new": 890
+    },
+    {
+      "level": 12,
+      "n": 1140,
+      "input_flux": 394211.04854960827,
+      "sep": 990,
+      "initial": 143,
+      "profile95": 143,
+      "profile50": 101,
+      "new": 959
+    },
+    {
+      "level": 15,
+      "n": 1139,
+      "input_flux": 492763.81068701035,
+      "sep": 1039,
+      "initial": 384,
+      "profile95": 382,
+      "profile50": 256,
+      "new": 1011
+    },
+    {
+      "level": 20,
+      "n": 1138,
+      "input_flux": 657018.414249347,
+      "sep": 1061,
+      "initial": 498,
+      "profile95": 494,
+      "profile50": 308,
+      "new": 1033
+    },
+    {
+      "level": 30,
+      "n": 1144,
+      "input_flux": 985527.6213740207,
+      "sep": 1081,
+      "initial": 474,
+      "profile95": 470,
+      "profile50": 255,
+      "new": 1048
+    },
+    {
+      "level": 45,
+      "n": 1142,
+      "input_flux": 1478291.432061031,
+      "sep": 1098,
+      "initial": 488,
+      "profile95": 478,
+      "profile50": 236,
+      "new": 1070
+    }
+  ],
+  "companion_for": 9307,
+  "counterpart": {
+    "n": 287,
+    "trials": 3444,
+    "recovered": 3444,
+    "masked": 0,
+    "all_passed": 287
+  }
+}
